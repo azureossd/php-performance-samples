@@ -1,7 +1,7 @@
 {
     "require": {
         "slim/slim": "^4.15",
-        "slim/twig-view": "^2.5",
+        "slim/twig-view": "^3.4",
         "react/child-process": "0.6.7"
     }
 }
